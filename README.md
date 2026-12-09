@@ -1,4 +1,4 @@
-# NetMineR
+# NetMineR <img src="man/figures/logo.png" align="right" height="139" alt="NetMineR logo" />
 ### Network Mine R package
 For the installation:
 
