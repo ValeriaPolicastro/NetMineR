@@ -1,6 +1,9 @@
-# NetMineR Package in DEVELOPMENT!! <img src="man/figures/logo.jpeg" align="right" height="139" alt="NetMineR logo" />
+# NetMineR <img src="man/figures/logo.jpeg" align="right" height="139" alt="NetMineR logo" />
 
-### Network Mine R package
+###  Package in DEVELOPMENT!!
+
+###  Network Mine R package
+    
 For the installation:
 
 ```         
